@@ -9,7 +9,7 @@ return (
 <div>
 
     <div className="fondo">
-     <h1>MasterDesign</h1>
+     <h1>Somos Belcasub</h1>
      <div className="catalog">
 
 {products.map(product => (
@@ -24,7 +24,7 @@ return (
 
 <h2 className="foot">En busca de tu estilo personalizado?</h2>
 <a
-href={`https://wa.me/573228329420?text=Hola, me gustaria hablarte de un estilo personalizado`}
+href={`https://wa.me/573014554048?text=Hola, me gustaria hablarte de un estilo personalizado`}
 target="_blank"
 >
 <button>Dime de que trata</button>
